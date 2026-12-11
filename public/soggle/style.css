@@ -20,6 +20,7 @@ body {
   overflow: hidden;
   user-select: none;
   font-family: Bookerly;
+  background-color: rgba(245, 245, 220, 1);
 }
 
 button {
